@@ -1,4 +1,4 @@
-# MT1-FSD-LAB_2-1255
+# MT1_FSD_LAB_2_1255
 
 ## Server URL
 http://localhost:3000
